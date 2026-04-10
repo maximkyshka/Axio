@@ -1,0 +1,63 @@
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: CustomSkinLoader 14.28
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: DataDir: /home/maxostapenko/Завантажене/PrismLauncher-Linux-Qt6-Portable-10.0.5/instances/26.1.1/minecraft/CustomSkinLoader
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Operating System: Linux (amd64) version 6.19.11-200.fc43.x86_64
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Java Version: 25.0.1, Microsoft
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Minecraft: 26.1.1
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Config File: /home/maxostapenko/Завантажене/PrismLauncher-Linux-Qt6-Portable-10.0.5/instances/26.1.1/minecraft/CustomSkinLoader/CustomSkinLoader.json
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Try to load config.
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Successfully load config.
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: GameProfile
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: MojangAPI
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: Legacy
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: CustomSkinAPI
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: CustomSKinAPIPlus
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: UniSkinAPI
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: ElyByAPI
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: GlitchlessAPI
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: MinecraftCapesAPI
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: WynntilsAPI
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Successfully cleaned cache.
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: Successfully update config.
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: version : 14.28
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: buildNumber : 38
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: loadlist : [{ "name": "AxioSkins", "type": "CustomMS" }, { "name": "GameProfile", "type": "GameProfile" }, { "name": "Mojang", "type": "MojangAPI", "apiRoot": "https://api.mojang.com/", "sessionRoot": "https://sessionserver.mojang.com/" }, { "name": "LocalSkin", "type": "Legacy", "checkPNG": "false", "skin": "LocalSkin/skins/{USERNAME}.png", "model": "auto", "cape": "LocalSkin/capes/{USERNAME}.png", "elytra": "LocalSkin/elytras/{USERNAME}.png" }]
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: enableDynamicSkull : true
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: enableTransparentSkin : true
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: forceLoadAllTextures : true
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: enableCape : true
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: threadPoolSize : 8
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: enableLogStdOut : false
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: cacheExpiry : 0
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: forceUpdateSkull : true
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: enableLocalProfileCache : false
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: enableCacheAutoClean : true
+[2026-04-10 20:15:29] [Render thread/INFO] [CustomSkinLoader Core]: forceDisableCache : true
+[2026-04-10 20:15:29] [Maximka/INFO] [CustomSkinLoader Core]: Loading Maximka's profile.
+[2026-04-10 20:15:29] [Maximka/INFO] [CustomSkinLoader Core]: 1/4 Try to load profile from 'AxioSkins'.
+[2026-04-10 20:15:29] [Maximka/INFO] [CustomSkinLoader Core]: Type 'CustomMS' is not defined.
+[2026-04-10 20:15:29] [Maximka/INFO] [CustomSkinLoader Core]: 2/4 Try to load profile from 'GameProfile'.
+[2026-04-10 20:15:29] [Maximka/INFO] [CustomSkinLoader Core]: Profile not found.
+[2026-04-10 20:15:29] [Maximka/INFO] [CustomSkinLoader Core]: 3/4 Try to load profile from 'Mojang'.
+[2026-04-10 20:15:29] [Maximka/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.mojang.com/profiles/minecraft'.
+[2026-04-10 20:15:29] [Maximka/INFO] [CustomSkinLoader Core]: Payload: ["Maximka"]
+[2026-04-10 20:15:29] [Maximka/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 73)
+[2026-04-10 20:15:29] [Maximka/DEBUG] [CustomSkinLoader Core]: Content: [ {
+  "id" : "5b1afed81cbc40358343283a78cffb3e",
+  "name" : "maximka"
+} ]
+[2026-04-10 20:15:29] [Maximka/DEBUG] [CustomSkinLoader Core]: Try to request 'https://sessionserver.mojang.com/session/minecraft/profile/5b1afed81cbc40358343283a78cffb3e'.
+[2026-04-10 20:15:30] [Maximka/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 533)
+[2026-04-10 20:15:30] [Maximka/DEBUG] [CustomSkinLoader Core]: Content: {
+  "id" : "5b1afed81cbc40358343283a78cffb3e",
+  "name" : "maximka",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc3NTg0MTMyOTk2NSwKICAicHJvZmlsZUlkIiA6ICI1YjFhZmVkODFjYmM0MDM1ODM0MzI4M2E3OGNmZmIzZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJtYXhpbWthIiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzFhNGFmNzE4NDU1ZDRhYWI1MjhlN2E2MWY4NmZhMjVlNmEzNjlkMTc2OGRjYjEzZjdkZjMxOWE3MTNlYjgxMGIiCiAgICB9CiAgfQp9"
+  } ],
+  "profileActions" : [ ]
+}
+[2026-04-10 20:15:30] [Maximka/INFO] [CustomSkinLoader Core]: 4/4 Try to load profile from 'LocalSkin'.
+[2026-04-10 20:15:30] [Maximka/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2026-04-10 20:15:30] [Maximka/INFO] [CustomSkinLoader Core]: Maximka's profile loaded.
+[2026-04-10 20:15:30] [Maximka/INFO] [CustomSkinLoader Core]: (SkinUrl: http://textures.minecraft.net/texture/1a4af718455d4aab528e7a61f86fa25e6a369d1768dcb13f7df319a713eb810b , Model: default , CapeUrl: null  , Expiry: 1775841330)
